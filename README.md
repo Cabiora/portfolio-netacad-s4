@@ -3,7 +3,7 @@
 Portfolio personnel développé en **Node.js**, **Express** et **EJS** dans le cadre de l'examen d'informatique (Secondaire 4 — Collège Catts Pressoir, Prof. David Bélony).
 
 **Auteure :** Louissaint Anne Cora ([@Cabiora](https://github.com/Cabiora))  
-**Cours NetAcad :** Introduction à la cybersécurité (Module 4 sur 5 — Section 4.2)  
+**Cours NetAcad :** Introduction à la cybersécurité (100 % complété — 5 modules sur 5)  
 **Palette visuelle :** Wine Red (`#7F011F`) & Light Sand (`#F5EBD0`)
 
 ---
