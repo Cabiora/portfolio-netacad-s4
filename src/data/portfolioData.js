@@ -15,7 +15,7 @@ const portfolioData = {
   // 1. À propos (Nom, Photo, GitHub & Présentation)
   profile: {
     fullName: 'Louissaint Anne Cora',
-    photo: '/images/anne-cora.jpg',
+    photo: 'images/anne-cora.jpg',
     photoAlt: 'Portrait de Louissaint Anne Cora',
     status: 'Élève de Secondaire 4 – Collège Catts Pressoir',
     shortBio:

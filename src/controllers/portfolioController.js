@@ -10,6 +10,8 @@ function renderHome(req, res) {
   res.render('pages/index', {
     pageTitle: `${portfolioData.profile.fullName} — Portfolio`,
     data: portfolioData,
+    assetPrefix: '/',
+    homeHref: '/',
   });
 }
 
@@ -27,6 +29,8 @@ function renderNotFound(req, res) {
   res.status(404).render('pages/404', {
     pageTitle: 'Page introuvable (404)',
     data: portfolioData,
+    assetPrefix: '/',
+    homeHref: '/',
   });
 }
 

@@ -1,0 +1,467 @@
+/*
+ * Feuille de style du portfolio — Palette Wine Red (#7F011F) & Light Sand (#F5EBD0).
+ * Toutes les couleurs sont centralisées dans :root pour rester faciles à expliquer et ajuster.
+ */
+:root {
+  --wine-red: #7F011F;
+  --wine-red-dark: #5C0016;
+  --light-sand: #F5EBD0;
+  --light-sand-soft: #FAF4E4;
+  --bg-color: var(--light-sand);
+  --surface-color: var(--light-sand-soft);
+  --text-color: #2D0B13;
+  --muted-color: #5E343D;
+  --accent-color: var(--wine-red);
+  --border-color: rgba(127, 1, 31, 0.22);
+  --shadow-soft: 0 6px 18px rgba(127, 1, 31, 0.08);
+  --radius: 10px;
+  --max-width: 1040px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.65;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+a {
+  color: var(--wine-red);
+}
+
+/* En-tête Wine Red avec texte Light Sand */
+.site-header {
+  background-color: var(--wine-red);
+  border-bottom: 2px solid var(--wine-red-dark);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  color: var(--light-sand);
+  letter-spacing: 0.02em;
+}
+
+.brand-avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 24%;
+  border: 2px solid var(--light-sand);
+}
+
+.main-nav {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: var(--light-sand);
+  opacity: 0.85;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding-bottom: 0.2rem;
+  border-bottom: 2px solid transparent;
+  transition: opacity 0.2s ease, border-color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  opacity: 1;
+  border-bottom-color: var(--light-sand);
+}
+
+/* Sections */
+.section {
+  padding: 3rem 0;
+  border-bottom: 1px solid var(--border-color);
+  scroll-margin-top: 4.5rem;
+}
+
+.section-last {
+  border-bottom: none;
+}
+
+.section-header {
+  margin-bottom: 1.5rem;
+}
+
+.section h2 {
+  color: var(--wine-red);
+  font-size: 1.7rem;
+  margin: 0.2rem 0 0;
+}
+
+.subsection-title {
+  color: var(--wine-red);
+  font-size: 1.25rem;
+  margin: 2.25rem 0 1rem;
+}
+
+/* Hero / À propos avec photo à côté du nom */
+.hero {
+  padding-top: 3rem;
+}
+
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+  flex-wrap: wrap;
+}
+
+.hero-photo-frame {
+  flex: 0 0 auto;
+  width: 170px;
+  height: 205px;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 3px solid var(--wine-red);
+  box-shadow: 0 10px 24px rgba(127, 1, 31, 0.18);
+  background-color: var(--wine-red-dark);
+}
+
+.hero-photo {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: 50% 24%;
+}
+
+.hero-text {
+  flex: 1 1 320px;
+}
+
+.hero h1 {
+  margin: 0.35rem 0 0.75rem;
+  font-size: clamp(1.9rem, 4vw, 2.5rem);
+  color: var(--wine-red);
+  line-height: 1.2;
+}
+
+.bio {
+  font-size: 1.06rem;
+  max-width: 68ch;
+  margin: 0;
+}
+
+.eyebrow,
+.card-context {
+  font-size: 0.82rem;
+  color: var(--accent-color);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin: 0;
+}
+
+.meta-badges {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
+.meta-badges span,
+.meta-badges .badge-link {
+  background-color: var(--wine-red);
+  color: var(--light-sand);
+  border: 1px solid var(--wine-red-dark);
+  border-radius: var(--radius);
+  padding: 0.45rem 0.85rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.meta-badges .badge-link:hover {
+  background-color: var(--wine-red-dark);
+  transform: translateY(-1px);
+}
+
+/* Grilles et cartes */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.15rem;
+}
+
+.grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-soft);
+  border-color: var(--wine-red);
+}
+
+.card h3 {
+  margin: 0.35rem 0 0.65rem;
+  color: var(--wine-red);
+  font-size: 1.15rem;
+}
+
+.card p {
+  margin: 0;
+}
+
+.skill-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.skill-list li::marker {
+  color: var(--wine-red);
+}
+
+/* Projets */
+.project-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-featured {
+  border-left: 5px solid var(--wine-red);
+}
+
+.project-role {
+  font-size: 0.92rem;
+  color: var(--muted-color);
+  font-weight: 500;
+  margin-bottom: 0.5rem !important;
+}
+
+.project-link-wrap {
+  margin-top: 0.75rem !important;
+}
+
+.project-link {
+  display: inline-block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1.5px solid var(--wine-red);
+  padding-bottom: 0.1rem;
+}
+
+.project-link:hover {
+  opacity: 0.8;
+}
+
+.project-card .tags {
+  margin-top: auto;
+  padding-top: 0.95rem;
+}
+
+/* Chronologie NetAcad */
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.5rem;
+  position: relative;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0.45rem;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  background-color: var(--border-color);
+}
+
+.timeline-item {
+  position: relative;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -1.42rem;
+  top: 1.35rem;
+  width: 0.9rem;
+  height: 0.9rem;
+  border-radius: 50%;
+  background-color: var(--wine-red);
+  border: 2px solid var(--light-sand);
+  box-shadow: 0 0 0 2px var(--wine-red);
+}
+
+.timeline-item.is-current .timeline-marker {
+  background-color: var(--light-sand);
+}
+
+.timeline-item.is-upcoming .timeline-marker {
+  background-color: var(--light-sand-soft);
+  box-shadow: 0 0 0 2px var(--border-color);
+}
+
+.timeline-item.is-upcoming .timeline-card {
+  opacity: 0.88;
+  border-style: dashed;
+}
+
+.timeline-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.module-label {
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--wine-red);
+}
+
+.status-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+}
+
+.status-done {
+  background-color: var(--wine-red);
+  color: var(--light-sand);
+}
+
+.status-current {
+  background-color: var(--light-sand);
+  color: var(--wine-red);
+  border: 1.5px solid var(--wine-red);
+}
+
+.status-upcoming {
+  background-color: transparent;
+  color: var(--muted-color);
+  border: 1px dashed var(--border-color);
+}
+
+/* Tags */
+.tags {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 0.9rem;
+}
+
+.tag {
+  font-size: 0.8rem;
+  background-color: var(--light-sand);
+  color: var(--wine-red);
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  padding: 0.2rem 0.65rem;
+  font-weight: 600;
+}
+
+/* Cartes de capacités numérotées */
+.capability-card {
+  position: relative;
+}
+
+.capability-index {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 0.85rem;
+  color: var(--light-sand);
+  background-color: var(--wine-red);
+  padding: 0.15rem 0.55rem;
+  border-radius: 6px;
+}
+
+/* Pied de page */
+.site-footer {
+  background-color: var(--wine-red);
+  color: var(--light-sand);
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-link {
+  color: var(--light-sand);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* Responsive tablette / mobile */
+@media (max-width: 760px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 2.25rem 0;
+  }
+
+  .hero-photo-frame {
+    width: 140px;
+    height: 170px;
+  }
+}

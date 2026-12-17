@@ -1,7 +1,7 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a href="/" class="brand">
-      <img src="<%= data.profile.photo %>" alt="<%= data.profile.photoAlt %>" class="brand-avatar" />
+    <a href="<%= homeHref %>" class="brand">
+      <img src="<%= assetPrefix %><%= data.profile.photo %>" alt="<%= data.profile.photoAlt %>" class="brand-avatar" />
       <span><%= data.profile.fullName %></span>
     </a>
     <nav class="main-nav" aria-label="Navigation principale">

@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Louissaint Anne Cora — Portfolio</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+  <body>
+    <header class="site-header">
+  <div class="container header-inner">
+    <a href="./" class="brand">
+      <img src="./images/anne-cora.jpg" alt="Portrait de Louissaint Anne Cora" class="brand-avatar" />
+      <span>Louissaint Anne Cora</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#apropos" class="active">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Notions &amp; Projets</a>
+      <a href="#capacites">Capacités</a>
+    </nav>
+  </div>
+</header>
+
+
+    <main class="container">
+      <!-- 1. À propos (Photo, Nom & Présentation) -->
+      <section id="apropos" class="section hero">
+        <div class="hero-identity">
+          <div class="hero-photo-frame">
+            <img
+              src="./images/anne-cora.jpg"
+              alt="Portrait de Louissaint Anne Cora"
+              class="hero-photo"
+            />
+          </div>
+          <div class="hero-text">
+            <p class="eyebrow">Élève de Secondaire 4 – Collège Catts Pressoir</p>
+            <h1>Louissaint Anne Cora</h1>
+            <p class="bio">Apprenante en informatique sur Cisco Networking Academy (NetAcad), spécialisée dans le cours Introduction à la cybersécurité (actuellement au Module 4 sur 5), avec des bases solides en développement web (Node.js, Express, HTML5, CSS3 et JavaScript).</p>
+          </div>
+        </div>
+        <div class="meta-badges">
+          <span><strong>Parcours NetAcad :</strong> Introduction à la cybersécurité</span>
+          <span><strong>Progression :</strong> Module 4 sur 5 (Section 4.2)</span>
+          <span><strong>Architecture :</strong> Node.js / Express / EJS</span>
+          <a
+            href="https://github.com/Cabiora"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="badge-link"
+          >
+            <strong>GitHub :</strong> @Cabiora ↗
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. Compétences informatiques -->
+      <section id="competences" class="section">
+        <div class="section-header">
+          <p class="eyebrow">Savoir-faire technique</p>
+          <h2>Compétences informatiques</h2>
+        </div>
+        <div class="grid grid-2">
+          
+            <article class="card skill-card">
+              <div class="card-top">
+                <span class="card-context">Gouvernance</span>
+              </div>
+              <h3>Fondamentaux &amp; Gouvernance</h3>
+              <ul class="skill-list">
+                
+                  <li>Modèle du Cube de McCumber (Confidentialité, Intégrité, Disponibilité)</li>
+                
+                  <li>Protection des données au repos, en transit et en traitement</li>
+                
+                  <li>Normes NIST (bonnes pratiques et phrases secrètes)</li>
+                
+                  <li>Gestion de l’identité en ligne</li>
+                
+              </ul>
+            </article>
+          
+            <article class="card skill-card">
+              <div class="card-top">
+                <span class="card-context">Menaces</span>
+              </div>
+              <h3>Analyse des Menaces</h3>
+              <ul class="skill-list">
+                
+                  <li>Malwares : rançongiciels, chevaux de Troie, virus, vers, rootkits, spyware, backdoors</li>
+                
+                  <li>Ingénierie sociale : pretexting, talonnage, quiproquo</li>
+                
+                  <li>Attaques réseau : DDoS / Botnets, Man-in-the-Middle, empoisonnement SEO</li>
+                
+                  <li>Attaques de mots de passe : force brute, dictionnaire, tables arc-en-ciel</li>
+                
+                  <li>Vulnérabilités matérielles (Rowhammer, Meltdown, Spectre) et logicielles (dépassement de tampon)</li>
+                
+              </ul>
+            </article>
+          
+            <article class="card skill-card">
+              <div class="card-top">
+                <span class="card-context">Défense</span>
+              </div>
+              <h3>Défense &amp; Technologies Réseau</h3>
+              <ul class="skill-list">
+                
+                  <li>Pare-feux (NAT, applicatif, proxy, proxy inverse)</li>
+                
+                  <li>Balayage de ports et systèmes IDS / IPS</li>
+                
+                  <li>Détection en temps réel et protection zero-day</li>
+                
+                  <li>Chiffrement (EFS), VPN, sécurisation Wi-Fi (WPA2)</li>
+                
+                  <li>Authentification 2FA et protocole OAuth</li>
+                
+              </ul>
+            </article>
+          
+            <article class="card skill-card">
+              <div class="card-top">
+                <span class="card-context">Web &amp; Serveur</span>
+              </div>
+              <h3>Développement Web</h3>
+              <ul class="skill-list">
+                
+                  <li>Node.js &amp; Express (architecture MVC, routes, contrôleurs, API JSON)</li>
+                
+                  <li>Moteur de templates EJS et séparation données / vues</li>
+                
+                  <li>HTML5 sémantique et structuration de contenu</li>
+                
+                  <li>CSS3 (variables, grilles, mise en page responsive)</li>
+                
+                  <li>JavaScript côté client &amp; collaboration Git / GitHub</li>
+                
+              </ul>
+            </article>
+          
+        </div>
+      </section>
+
+      <!-- 3. Notions et projets réalisés -->
+      <section id="projets" class="section">
+        <div class="section-header">
+          <p class="eyebrow">Parcours Cisco Networking Academy</p>
+          <h2>Notions et projets réalisés</h2>
+        </div>
+
+        <ol class="timeline">
+          
+            <li class="timeline-item is-done">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="module-label">Module 1</span>
+                  <span class="status-badge status-done">
+                    Terminé
+                  </span>
+                </div>
+                <h3>Introduction à la cybersécurité</h3>
+                <p>Données personnelles et organisationnelles, IoT et Big Data, Cube de McCumber, profils d’attaquants et étude de cas Stuxnet.</p>
+              </div>
+            </li>
+          
+            <li class="timeline-item is-done">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="module-label">Module 2</span>
+                  <span class="status-badge status-done">
+                    Terminé
+                  </span>
+                </div>
+                <h3>Attaques, concepts et techniques</h3>
+                <p>Malwares et symptômes, ingénierie sociale, attaques réseau et sur les mots de passe, APT, cryptojacking, failles matérielles et logicielles.</p>
+              </div>
+            </li>
+          
+            <li class="timeline-item is-done">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="module-label">Module 3</span>
+                  <span class="status-badge status-done">
+                    Terminé
+                  </span>
+                </div>
+                <h3>Protection des données et confidentialité</h3>
+                <p>Protection des équipements, sécurité Wi-Fi et VPN, phrases secrètes NIST, chiffrement EFS, sauvegardes, 2FA et OAuth.</p>
+              </div>
+            </li>
+          
+            <li class="timeline-item is-current">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="module-label">Module 4</span>
+                  <span class="status-badge status-current">
+                    En cours – Section 4.2
+                  </span>
+                </div>
+                <h3>Équipements et technologies de cybersécurité</h3>
+                <p>Pare-feux, balayage de ports, systèmes IDS/IPS, détection en temps réel et protection contre les attaques zero-day.</p>
+              </div>
+            </li>
+          
+            <li class="timeline-item is-upcoming">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="module-label">Module 5</span>
+                  <span class="status-badge status-upcoming">
+                    À venir
+                  </span>
+                </div>
+                <h3>Allez-vous faire une carrière dans la cybersécurité ?</h3>
+                <p>Découverte des métiers, parcours professionnels et perspectives de carrière dans le domaine de la cybersécurité.</p>
+              </div>
+            </li>
+          
+        </ol>
+
+        <h3 class="subsection-title">Projets réalisés</h3>
+        <div class="grid grid-2">
+          
+            <article class="card project-card project-featured">
+              <p class="card-context">Projet phare — Node.js | En développement depuis 2025</p>
+              <h3>SYGHH — Système de Gestion Hospitalière</h3>
+              
+              <p>Application web de gestion hospitalière développée en Node.js depuis 2025. Ce projet de longue haleine illustre ma maîtrise du développement backend et renforce directement l’importance des bonnes pratiques de cybersécurité apprises sur Cisco NetAcad (confidentialité, intégrité et disponibilité des données).</p>
+              
+              <div class="tags">
+                
+                  <span class="tag">Node.js</span>
+                
+                  <span class="tag">Backend</span>
+                
+                  <span class="tag">Gestion hospitalière</span>
+                
+                  <span class="tag">Cybersécurité (CIA)</span>
+                
+              </div>
+            </article>
+          
+            <article class="card project-card ">
+              <p class="card-context">Projet d’équipe — HTML, CSS, JavaScript | Licence MIT | 86 commits</p>
+              <h3>Number-games</h3>
+              
+                <p class="project-role">Développeuse backend / logique applicative (@Cabiora) en équipe avec @Valkiree (Frontend) et @Nainah178 (Design).</p>
+              
+              <p>Jeu web interactif de devinette de nombre aléatoire avec 4 niveaux de difficulté (1–100 en 5 essais jusqu’à 1–10 000 en 1 essai) et système d’indices dynamiques (plus grand, plus petit, pair, impair).</p>
+              
+                <p class="project-link-wrap">
+                  <a
+                    href="https://github.com/Cabiora/Number-games"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    Voir le dépôt GitHub ↗
+                  </a>
+                </p>
+              
+              <div class="tags">
+                
+                  <span class="tag">HTML5</span>
+                
+                  <span class="tag">CSS3</span>
+                
+                  <span class="tag">JavaScript</span>
+                
+                  <span class="tag">Travail d’équipe</span>
+                
+                  <span class="tag">MIT</span>
+                
+              </div>
+            </article>
+          
+            <article class="card project-card ">
+              <p class="card-context">Collège Catts Pressoir</p>
+              <h3>Application Web de Bar scolaire</h3>
+              
+              <p>Application web conçue pour le bar de mon école afin de faciliter la présentation et la gestion du service scolaire.</p>
+              
+              <div class="tags">
+                
+                  <span class="tag">Web</span>
+                
+                  <span class="tag">Interface utilisateur</span>
+                
+                  <span class="tag">Gestion scolaire</span>
+                
+              </div>
+            </article>
+          
+            <article class="card project-card ">
+              <p class="card-context">HTML, CSS, JavaScript</p>
+              <h3>Application Web To-Do List dynamique</h3>
+              
+              <p>Application web interactive de gestion de tâches permettant d’organiser ses activités au quotidien grâce à une interface dynamique en HTML, CSS et JavaScript.</p>
+              
+              <div class="tags">
+                
+                  <span class="tag">HTML5</span>
+                
+                  <span class="tag">CSS3</span>
+                
+                  <span class="tag">JavaScript</span>
+                
+              </div>
+            </article>
+          
+            <article class="card project-card ">
+              <p class="card-context">Projet collaboratif — GitHub | 7 contributeurs | 10 commits</p>
+              <h3>Gold25</h3>
+              
+              <p>Dépôt collaboratif dédié au travail en équipe sur GitHub, au partage de ressources (Splaceproject.docx) et à l’expérimentation de feuilles de style CSS.</p>
+              
+                <p class="project-link-wrap">
+                  <a
+                    href="https://github.com/Cabiora/Gold25"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    Voir le dépôt GitHub ↗
+                  </a>
+                </p>
+              
+              <div class="tags">
+                
+                  <span class="tag">GitHub</span>
+                
+                  <span class="tag">Collaboration</span>
+                
+                  <span class="tag">CSS3</span>
+                
+              </div>
+            </article>
+          
+            <article class="card project-card ">
+              <p class="card-context">Projet d’examen — Secondaire 4</p>
+              <h3>Portfolio personnel interactif en Node.js</h3>
+              
+              <p>Application web structurée avec Node.js, Express et EJS séparant les données, les routes, le contrôleur et les vues dynamiques pour présenter mon parcours NetAcad.</p>
+              
+              <div class="tags">
+                
+                  <span class="tag">Node.js</span>
+                
+                  <span class="tag">Express</span>
+                
+                  <span class="tag">EJS</span>
+                
+                  <span class="tag">HTML5</span>
+                
+                  <span class="tag">CSS3</span>
+                
+                  <span class="tag">JavaScript</span>
+                
+              </div>
+            </article>
+          
+        </div>
+      </section>
+
+      <!-- 4. Ce que je suis désormais capable de faire -->
+      <section id="capacites" class="section section-last">
+        <div class="section-header">
+          <p class="eyebrow">Application concrète</p>
+          <h2>Ce que je suis désormais capable de faire</h2>
+        </div>
+        <div class="grid grid-2">
+          
+            <article class="card capability-card">
+              <span class="capability-index">01</span>
+              <h3>Sécuriser mes appareils et réseaux</h3>
+              <p>Configurer et utiliser pare-feu, antivirus, mises à jour système, chiffrement EFS, Wi-Fi WPA2 et VPN sur réseau public.</p>
+            </article>
+          
+            <article class="card capability-card">
+              <span class="capability-index">02</span>
+              <h3>Protéger les comptes et identités</h3>
+              <p>Appliquer les phrases secrètes NIST, activer l’authentification à deux facteurs (2FA) et adopter les bonnes pratiques d’identité en ligne.</p>
+            </article>
+          
+            <article class="card capability-card">
+              <span class="capability-index">03</span>
+              <h3>Repérer les cybermenaces</h3>
+              <p>Identifier les symptômes de malwares, les tentatives d’ingénierie sociale ainsi que les attaques sur les mots de passe ou les réseaux.</p>
+            </article>
+          
+            <article class="card capability-card">
+              <span class="capability-index">04</span>
+              <h3>Comprendre l’architecture défensive d’une organisation</h3>
+              <p>Expliquer le rôle des pare-feux, serveurs proxy, systèmes IDS/IPS et politiques de sécurité dans la protection d’un réseau.</p>
+            </article>
+          
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+  <div class="container footer-inner">
+    <p>
+      Louissaint Anne Cora — Collège Catts Pressoir (Secondaire 4) |
+      Examen d’informatique — 1er semestre
+    </p>
+    <a href="https://github.com/Cabiora" target="_blank" rel="noopener noreferrer" class="footer-link">
+      GitHub : @Cabiora
+    </a>
+  </div>
+</footer>
+<script src="./js/main.js"></script>
+
+  </body>
+</html>
