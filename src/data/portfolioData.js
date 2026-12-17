@@ -25,6 +25,15 @@ const portfolioData = {
     stack: 'Node.js / Express / EJS',
     githubHandle: '@Cabiora',
     githubUrl: 'https://github.com/Cabiora',
+    certificate: {
+      title: 'Certificat Cisco Networking Academy',
+      course: 'Introduction à la cybersécurité',
+      date: '17 décembre 2026',
+      score: 'Examen final réussi (80 %) • Progression 100 %',
+      image: 'images/certificat-netacad.jpg',
+      imageAlt:
+        'Certificat Cisco Networking Academy Introduction à la cybersécurité décerné à Anne cora Louissaint le 17 décembre 2026',
+    },
   },
 
   // 2. Compétences informatiques (4 pôles actualisés)

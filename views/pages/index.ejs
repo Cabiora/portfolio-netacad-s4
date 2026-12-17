@@ -34,6 +34,35 @@
             <strong>GitHub :</strong> <%= data.profile.githubHandle %> ↗
           </a>
         </div>
+
+        <!-- Encadré certificat dans la section de présentation -->
+        <div class="certificate-showcase card" aria-label="Certificat Cisco Networking Academy">
+          <div class="certificate-info">
+            <p class="eyebrow">Certification officielle</p>
+            <h2><%= data.profile.certificate.title %></h2>
+            <p class="certificate-course">
+              <strong>Cours :</strong> <%= data.profile.certificate.course %>
+            </p>
+            <p class="certificate-meta">
+              <%= data.profile.certificate.score %> • Délivré le <%= data.profile.certificate.date %>
+            </p>
+            <button type="button" class="btn-certificate" id="openCertificateModal">
+              Agrandir le certificat
+            </button>
+          </div>
+          <button
+            type="button"
+            class="certificate-preview-btn"
+            id="previewCertificateBtn"
+            aria-label="Agrandir l'image du certificat Cisco Networking Academy"
+          >
+            <img
+              src="<%= assetPrefix %><%= data.profile.certificate.image %>"
+              alt="<%= data.profile.certificate.imageAlt %>"
+              class="certificate-thumb"
+            />
+          </button>
+        </div>
       </section>
 
       <!-- 2. Compétences informatiques -->
@@ -133,6 +162,35 @@
         </div>
       </section>
     </main>
+
+    <!-- Fenêtre d'agrandissement du certificat -->
+    <div
+      class="certificate-modal"
+      id="certificateModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="certificateModalTitle"
+      hidden
+    >
+      <div class="certificate-modal-content">
+        <div class="certificate-modal-header">
+          <h2 id="certificateModalTitle"><%= data.profile.certificate.title %></h2>
+          <button
+            type="button"
+            class="certificate-modal-close"
+            id="closeCertificateModal"
+            aria-label="Fermer l'aperçu du certificat"
+          >
+            &times;
+          </button>
+        </div>
+        <img
+          src="<%= assetPrefix %><%= data.profile.certificate.image %>"
+          alt="<%= data.profile.certificate.imageAlt %>"
+          class="certificate-full"
+        />
+      </div>
+    </div>
 
     <%- include('../partials/footer') %>
   </body>
