@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-netacad-s4",
+  "version": "1.0.0",
+  "description": "Portfolio personnel Node.js pour l'examen d'informatique Secondaire 4 - Collège Catts Pressoir",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2"
+  }
+}

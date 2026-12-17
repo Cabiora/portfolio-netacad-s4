@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <%- include('../partials/head') %>
+  <body>
+    <%- include('../partials/header') %>
+
+    <main class="container">
+      <!-- 1. À propos (Photo, Nom & Présentation) -->
+      <section id="apropos" class="section hero">
+        <div class="hero-identity">
+          <div class="hero-photo-frame">
+            <img
+              src="<%= data.profile.photo %>"
+              alt="<%= data.profile.photoAlt %>"
+              class="hero-photo"
+            />
+          </div>
+          <div class="hero-text">
+            <p class="eyebrow"><%= data.profile.status %></p>
+            <h1><%= data.profile.fullName %></h1>
+            <p class="bio"><%= data.profile.shortBio %></p>
+          </div>
+        </div>
+        <div class="meta-badges">
+          <span><strong>Parcours NetAcad :</strong> <%= data.profile.netacadCourse %></span>
+          <span><strong>Progression :</strong> <%= data.profile.currentLevel %></span>
+          <span><strong>Architecture :</strong> <%= data.profile.stack %></span>
+          <a
+            href="<%= data.profile.githubUrl %>"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="badge-link"
+          >
+            <strong>GitHub :</strong> <%= data.profile.githubHandle %> ↗
+          </a>
+        </div>
+      </section>
+
+      <!-- 2. Compétences informatiques -->
+      <section id="competences" class="section">
+        <div class="section-header">
+          <p class="eyebrow">Savoir-faire technique</p>
+          <h2>Compétences informatiques</h2>
+        </div>
+        <div class="grid grid-2">
+          <% data.skills.forEach((group) => { %>
+            <article class="card skill-card">
+              <div class="card-top">
+                <span class="card-context"><%= group.tag %></span>
+              </div>
+              <h3><%= group.category %></h3>
+              <ul class="skill-list">
+                <% group.items.forEach((item) => { %>
+                  <li><%= item %></li>
+                <% }) %>
+              </ul>
+            </article>
+          <% }) %>
+        </div>
+      </section>
+
+      <!-- 3. Notions et projets réalisés -->
+      <section id="projets" class="section">
+        <div class="section-header">
+          <p class="eyebrow">Parcours Cisco Networking Academy</p>
+          <h2>Notions et projets réalisés</h2>
+        </div>
+
+        <ol class="timeline">
+          <% data.timeline.forEach((step) => { %>
+            <li class="timeline-item is-<%= step.state %>">
+              <div class="timeline-marker" aria-hidden="true"></div>
+              <div class="card timeline-card">
+                <div class="timeline-meta">
+                  <span class="module-label"><%= step.module %></span>
+                  <span class="status-badge status-<%= step.state %>">
+                    <%= step.status %>
+                  </span>
+                </div>
+                <h3><%= step.title %></h3>
+                <p><%= step.description %></p>
+              </div>
+            </li>
+          <% }) %>
+        </ol>
+
+        <h3 class="subsection-title">Projets réalisés</h3>
+        <div class="grid grid-2">
+          <% data.projects.forEach((project) => { %>
+            <article class="card project-card <%= project.featured ? 'project-featured' : '' %>">
+              <p class="card-context"><%= project.context %></p>
+              <h3><%= project.title %></h3>
+              <% if (project.role) { %>
+                <p class="project-role"><%= project.role %></p>
+              <% } %>
+              <p><%= project.description %></p>
+              <% if (project.repoUrl) { %>
+                <p class="project-link-wrap">
+                  <a
+                    href="<%= project.repoUrl %>"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-link"
+                  >
+                    Voir le dépôt GitHub ↗
+                  </a>
+                </p>
+              <% } %>
+              <div class="tags">
+                <% project.technologies.forEach((tech) => { %>
+                  <span class="tag"><%= tech %></span>
+                <% }) %>
+              </div>
+            </article>
+          <% }) %>
+        </div>
+      </section>
+
+      <!-- 4. Ce que je suis désormais capable de faire -->
+      <section id="capacites" class="section section-last">
+        <div class="section-header">
+          <p class="eyebrow">Application concrète</p>
+          <h2>Ce que je suis désormais capable de faire</h2>
+        </div>
+        <div class="grid grid-2">
+          <% data.capabilities.forEach((capability, index) => { %>
+            <article class="card capability-card">
+              <span class="capability-index">0<%= index + 1 %></span>
+              <h3><%= capability.title %></h3>
+              <p><%= capability.description %></p>
+            </article>
+          <% }) %>
+        </div>
+      </section>
+    </main>
+
+    <%- include('../partials/footer') %>
+  </body>
+</html>
